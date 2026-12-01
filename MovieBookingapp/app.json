@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "MovieBooking",
+    "slug": "MovieBookingapp",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cinebooking.app"
+    },
+    "android": {
+      "package": "com.cinebooking.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#090D16",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4b1bef8f-ac74-4c59-8880-961973e50b67"
+      }
+    }
+  }
+}
